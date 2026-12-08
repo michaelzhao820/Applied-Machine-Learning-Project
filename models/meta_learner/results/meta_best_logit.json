@@ -1,0 +1,24 @@
+{
+  "method": "logit",
+  "best_subset": [
+    "CatBoost",
+    "XGBoost",
+    "NeuralNet",
+    "RandomForest",
+    "MoE"
+  ],
+  "nested_cv_auc": 0.7991650858913848,
+  "insample_auc": 0.7992720143927339,
+  "weights": {
+    "standardized_coef": {
+      "CatBoost": 0.4545,
+      "XGBoost": 0.2594,
+      "NeuralNet": 0.1305,
+      "RandomForest": -0.0609,
+      "MoE": 0.5656
+    },
+    "intercept": -3.0976
+  },
+  "n_restarts": 4,
+  "seed": 42
+}

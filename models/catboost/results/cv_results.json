@@ -1,0 +1,53 @@
+{
+  "params": {
+    "loss_function": "Logloss",
+    "eval_metric": "AUC",
+    "task_type": "GPU",
+    "devices": "0",
+    "iterations": 10000,
+    "od_type": "Iter",
+    "od_wait": 200,
+    "use_best_model": true,
+    "random_seed": 42,
+    "allow_writing_files": false,
+    "depth": 6,
+    "l2_leaf_reg": 3.2362061120339605,
+    "random_strength": 2.418532008560192,
+    "border_count": 229,
+    "bootstrap_type": "Bernoulli",
+    "grow_policy": "Lossguide",
+    "subsample": 0.6863274386564837,
+    "min_data_in_leaf": 24,
+    "max_leaves": 19,
+    "learning_rate": 0.025
+  },
+  "fold_auc": [
+    0.7958460398993029,
+    0.8047830649130111,
+    0.7942238897070337,
+    0.8014347741262079,
+    0.7940531489141823
+  ],
+  "mean_auc": 0.7980681835119476,
+  "std_auc": 0.004295592729981346,
+  "best_iteration": [
+    2619,
+    2586,
+    2285,
+    3019,
+    2737
+  ],
+  "oof_auc": 0.7980378438318493,
+  "fold_time_s": [
+    46.31525254249573,
+    45.60198736190796,
+    41.332337617874146,
+    51.86685371398926,
+    47.983304262161255
+  ],
+  "total_time_s": 233.09973549842834,
+  "lgbm_reference_auc": 0.7978,
+  "full_model_iterations": 3047,
+  "full_model_time_s": 50.391749143600464,
+  "corr_full_vs_foldavg": 0.990630338905969
+}

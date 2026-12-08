@@ -1,0 +1,12 @@
+{
+  "method": "equal_weight_rank_average",
+  "best_subset": [
+    "CatBoost",
+    "LightGBM",
+    "XGBoost",
+    "MoE"
+  ],
+  "equal_rank_auc": 0.7990739514274943,
+  "equal_prob_auc": 0.7990870296101207,
+  "note": "equal weights; no fitting so OOF AUC is leak-free"
+}

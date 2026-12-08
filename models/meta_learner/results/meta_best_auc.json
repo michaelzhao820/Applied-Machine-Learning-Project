@@ -1,0 +1,21 @@
+{
+  "method": "auc",
+  "best_subset": [
+    "CatBoost",
+    "LightGBM",
+    "XGBoost",
+    "NeuralNet",
+    "MoE"
+  ],
+  "nested_cv_auc": 0.7990856325672133,
+  "insample_auc": 0.7991424835497094,
+  "weights": {
+    "CatBoost": 0.3034,
+    "LightGBM": 0.1505,
+    "XGBoost": 0.2903,
+    "NeuralNet": 0.0605,
+    "MoE": 0.1954
+  },
+  "n_restarts": 4,
+  "seed": 42
+}

@@ -1,0 +1,16 @@
+{
+  "params": {
+    "depth": 6,
+    "l2_leaf_reg": 3.2362061120339605,
+    "random_strength": 2.418532008560192,
+    "border_count": 229,
+    "bootstrap_type": "Bernoulli",
+    "grow_policy": "Lossguide",
+    "subsample": 0.6863274386564837,
+    "min_data_in_leaf": 24,
+    "max_leaves": 19,
+    "learning_rate": 0.025
+  },
+  "tuning_mean_auc_at_lr_0.05": 0.7972305840482081,
+  "tuning_trial": 54
+}

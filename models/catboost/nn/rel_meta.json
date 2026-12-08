@@ -1,0 +1,201 @@
+{
+ "cap": {
+  "bur": 24,
+  "bb": 96,
+  "prev": 24,
+  "ins": 128,
+  "pos": 64,
+  "cc": 48
+ },
+ "n_train": 307511,
+ "n_app": 356255,
+ "tables": {
+  "bur": {
+   "num": [
+    "DAYS_CREDIT",
+    "CREDIT_DAY_OVERDUE",
+    "DAYS_CREDIT_ENDDATE",
+    "DAYS_CREDIT_ENDDATE_isna",
+    "DAYS_ENDDATE_FACT",
+    "DAYS_ENDDATE_FACT_isna",
+    "AMT_CREDIT_MAX_OVERDUE",
+    "AMT_CREDIT_MAX_OVERDUE_isna",
+    "CNT_CREDIT_PROLONG",
+    "AMT_CREDIT_SUM",
+    "AMT_CREDIT_SUM_DEBT",
+    "AMT_CREDIT_SUM_DEBT_isna",
+    "AMT_CREDIT_SUM_LIMIT",
+    "AMT_CREDIT_SUM_LIMIT_isna",
+    "AMT_CREDIT_SUM_OVERDUE",
+    "DAYS_CREDIT_UPDATE",
+    "AMT_ANNUITY",
+    "AMT_ANNUITY_isna",
+    "DEBT_RATIO",
+    "DEBT_RATIO_isna",
+    "OVERDUE_RATIO",
+    "OVERDUE_RATIO_isna",
+    "ANN_RATIO",
+    "ANN_RATIO_isna"
+   ],
+   "cat": {
+    "CREDIT_ACTIVE": 5,
+    "CREDIT_CURRENCY": 5,
+    "CREDIT_TYPE": 12
+   },
+   "n_records": 1716428,
+   "truncated_frac": 0.0038481078146010202,
+   "coverage_train": 0.8568506492450677,
+   "coverage_test": 0.8682094206466436,
+   "mean_len_train": 4.748441519165168
+  },
+  "bb": {
+   "num": [
+    "MONTHS"
+   ],
+   "cat": {
+    "STATUS": 10
+   },
+   "n_records": 24179741,
+   "parent": "bur",
+   "truncated_frac": 0.584724294606795,
+   "coverage_train": 0.29992748226892696,
+   "coverage_test": 0.868024782537338,
+   "mean_len_train": 21.65323842073942
+  },
+  "prev": {
+   "num": [
+    "AMT_ANNUITY",
+    "AMT_ANNUITY_isna",
+    "AMT_APPLICATION",
+    "AMT_CREDIT",
+    "AMT_DOWN_PAYMENT",
+    "AMT_DOWN_PAYMENT_isna",
+    "AMT_GOODS_PRICE",
+    "AMT_GOODS_PRICE_isna",
+    "HOUR_APPR_PROCESS_START",
+    "NFLAG_LAST_APPL_IN_DAY",
+    "RATE_DOWN_PAYMENT",
+    "RATE_DOWN_PAYMENT_isna",
+    "DAYS_DECISION",
+    "CNT_PAYMENT",
+    "CNT_PAYMENT_isna",
+    "DAYS_FIRST_DRAWING",
+    "DAYS_FIRST_DRAWING_isna",
+    "DAYS_FIRST_DUE",
+    "DAYS_FIRST_DUE_isna",
+    "DAYS_LAST_DUE_1ST_VERSION",
+    "DAYS_LAST_DUE_1ST_VERSION_isna",
+    "DAYS_LAST_DUE",
+    "DAYS_LAST_DUE_isna",
+    "DAYS_TERMINATION",
+    "DAYS_TERMINATION_isna",
+    "NFLAG_INSURED_ON_APPROVAL",
+    "NFLAG_INSURED_ON_APPROVAL_isna",
+    "APP_CREDIT_RATIO",
+    "APP_CREDIT_RATIO_isna",
+    "TOTAL_INTEREST",
+    "TOTAL_INTEREST_isna",
+    "ANN_CREDIT",
+    "ANN_CREDIT_isna"
+   ],
+   "cat": {
+    "NAME_CONTRACT_TYPE": 6,
+    "WEEKDAY_APPR_PROCESS_START": 9,
+    "FLAG_LAST_APPL_PER_CONTRACT": 4,
+    "NAME_CASH_LOAN_PURPOSE": 25,
+    "NAME_CONTRACT_STATUS": 6,
+    "NAME_PAYMENT_TYPE": 6,
+    "CODE_REJECT_REASON": 11,
+    "NAME_TYPE_SUITE": 9,
+    "NAME_CLIENT_TYPE": 6,
+    "NAME_GOODS_CATEGORY": 28,
+    "NAME_PORTFOLIO": 7,
+    "NAME_PRODUCT_TYPE": 5,
+    "CHANNEL_TYPE": 10,
+    "SELLERPLACE_AREA": 1148,
+    "NAME_SELLER_INDUSTRY": 13,
+    "NAME_YIELD_GROUP": 7,
+    "PRODUCT_COMBINATION": 19
+   },
+   "n_records": 1670214,
+   "truncated_frac": 0.005326263580595061,
+   "coverage_train": 0.9464929709831518,
+   "coverage_test": 0.9806335138683735,
+   "mean_len_train": 4.57394694823925
+  },
+  "ins": {
+   "num": [
+    "NUM_INSTALMENT_VERSION",
+    "NUM_INSTALMENT_NUMBER",
+    "DAYS_INSTALMENT",
+    "DAYS_ENTRY_PAYMENT",
+    "AMT_INSTALMENT",
+    "AMT_PAYMENT",
+    "DPD",
+    "DPD_POS",
+    "PAY_RATIO",
+    "DIFF"
+   ],
+   "cat": {},
+   "n_records": 13605401,
+   "parent": "prev",
+   "truncated_frac": 0.047651737717984206,
+   "orphan_frac": 0.09593491584702281,
+   "coverage_train": 0.9483985938714388,
+   "coverage_test": 0.9835877236172658,
+   "mean_len_train": 35.9335958713672
+  },
+  "pos": {
+   "num": [
+    "MONTHS",
+    "CNT_INSTALMENT",
+    "CNT_INSTALMENT_FUTURE",
+    "SK_DPD",
+    "SK_DPD_DEF"
+   ],
+   "cat": {
+    "NAME_CONTRACT_STATUS": 9
+   },
+   "n_records": 10001358,
+   "parent": "prev",
+   "truncated_frac": 0.07506470621289629,
+   "orphan_frac": 0.03860045805779575,
+   "coverage_train": 0.9412476301660754,
+   "coverage_test": 0.9807976366322009,
+   "mean_len_train": 25.75058453193544
+  },
+  "cc": {
+   "num": [
+    "MONTHS",
+    "AMT_BALANCE",
+    "AMT_CREDIT_LIMIT_ACTUAL",
+    "AMT_DRAWINGS_CURRENT",
+    "AMT_DRAWINGS_ATM_CURRENT",
+    "AMT_DRAWINGS_ATM_CURRENT_isna",
+    "AMT_PAYMENT_TOTAL_CURRENT",
+    "AMT_INST_MIN_REGULARITY",
+    "AMT_INST_MIN_REGULARITY_isna",
+    "AMT_TOTAL_RECEIVABLE",
+    "CNT_DRAWINGS_CURRENT",
+    "CNT_INSTALMENT_MATURE_CUM",
+    "CNT_INSTALMENT_MATURE_CUM_isna",
+    "SK_DPD",
+    "SK_DPD_DEF",
+    "BAL_LIMIT",
+    "BAL_LIMIT_isna",
+    "PAY_MIN",
+    "PAY_MIN_isna"
+   ],
+   "cat": {
+    "NAME_CONTRACT_STATUS": 7
+   },
+   "n_records": 3840312,
+   "parent": "prev",
+   "truncated_frac": 0.30007718122902516,
+   "orphan_frac": 0.2845070921320976,
+   "coverage_train": 0.2826077766323806,
+   "coverage_test": 0.34164204825209255,
+   "mean_len_train": 7.309439337129404
+  }
+ }
+}

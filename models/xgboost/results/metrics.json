@@ -1,0 +1,7 @@
+{
+  "model": "XGBoost, 600 selected features, additional trial 9",
+  "oof_auc_pooled": 0.797516,
+  "cv_auc_fold_mean": 0.797546,
+  "fold_auc": [0.80503, 0.79340, 0.80020, 0.79707, 0.79203],
+  "original_selection_cv_auc_fold_mean": 0.796961
+}

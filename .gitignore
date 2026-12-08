@@ -1,0 +1,10 @@
+# Raw CSVs, generated data and model files stay out of Git (see README: Data setup).
+data/
+work/
+*.parquet
+*.cbm
+*.pt
+*.npz
+__pycache__/
+.ipynb_checkpoints/
+.venv/
